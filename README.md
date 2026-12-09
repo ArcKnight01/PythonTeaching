@@ -44,7 +44,3 @@ python PythonTeaching/PythonTeaching.py
 
 - [Aidan Carrier](https://github.com/ArcKnight01): Author and repository owner.
 - Special thanks to Alex Marek for help on Python class constructors.
-
-## Notes
-
-- The README from before the coding-standards reformat is kept as [`README_OLD.md`](README_OLD.md).
