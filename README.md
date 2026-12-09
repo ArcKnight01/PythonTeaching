@@ -6,17 +6,17 @@
   <a href="https://www.microsoft.com/windows"><img src="https://img.shields.io/badge/platform-Windows-0078D6" alt="Windows" /></a>
 </p>
 
-Python teaching script covering printing, strings, and variables.
+Python teaching code and examples: a script covering printing, strings, and variables.
 
 **Repository:** [github.com/ArcKnight01/PythonTeaching](https://github.com/ArcKnight01/PythonTeaching)
 
 ## Installation
 
+- [Python 3](https://www.python.org/); optionally Visual Studio with the Python workload to open `PythonTeaching.sln`
 
 ```bash
 git clone https://github.com/ArcKnight01/PythonTeaching.git
 ```
-- [Python 3](https://www.python.org/); optionally Visual Studio with the Python workload to open `PythonTeaching.sln`
 
 ## File Structure
 
@@ -39,3 +39,7 @@ PythonTeaching/
 ## Authors and Contributors
 
 - [ArcKnight01](https://github.com/ArcKnight01): Repository owner.
+
+## Notes
+
+- Created November 2020.
