@@ -6,9 +6,18 @@
   <a href="https://visualstudio.microsoft.com/vs/community/"><img src="https://img.shields.io/badge/Visual%20Studio-Python%20project-5C2D91" alt="Visual Studio Python project" /></a>
 </p>
 
-Python teaching code and examples: a commented introductory Python tutorial script created on 11/18/2020 (November 2020) for the Bucs Robotics Club teaching event(s); a script covering printing, strings, and variables.
-
 **Repository:** [github.com/ArcKnight01/PythonTeaching](https://github.com/ArcKnight01/PythonTeaching)
+
+## Table of Contents
+
+- [Installation](#installation)
+- [Usage](#usage)
+- [Key Files](#key-files)
+- [Authors and Contributors](#authors-and-contributors)
+
+Python teaching code and examples.
+
+Created November 2020.
 
 ## Installation
 
@@ -26,19 +35,6 @@ Open `PythonTeaching.sln` in Visual Studio, or run the script directly:
 python PythonTeaching/PythonTeaching.py
 ```
 
-## File Structure
-
-```text
-PythonTeaching/
-├── PythonTeaching/
-│   ├── PythonTeaching.py
-│   └── PythonTeaching.pyproj
-├── PythonTeaching.sln
-├── .gitattributes
-├── .gitignore
-└── README.md
-```
-
 ## Key Files
 
 - [`PythonTeaching/PythonTeaching.py`](PythonTeaching/PythonTeaching.py): Walkthrough of variables, data types, print, operators, functions, arrays, loops, conditionals, and classes.
@@ -51,4 +47,4 @@ PythonTeaching/
 
 ## Notes
 
-- Created November 2020.
+- The README from before the coding-standards reformat is kept as [`README_OLD.md`](README_OLD.md).
