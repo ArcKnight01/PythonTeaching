@@ -5,7 +5,7 @@
   <a href="https://visualstudio.microsoft.com/vs/community/"><img src="https://img.shields.io/badge/Visual%20Studio-Python%20project-5C2D91" alt="Visual Studio Python project" /></a>
 </p>
 
-Commented introductory Python tutorial script created on 11/18/2020 for the Bucs Robotics Club teaching event(s).
+Python teaching code and examples: a commented introductory Python tutorial script created on 11/18/2020 (November 2020) for the Bucs Robotics Club teaching event(s).
 
 ## Usage
 
